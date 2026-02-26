@@ -1,0 +1,16 @@
+success=(result)=>{
+    return{
+        status:'success',
+        result:result
+    }
+};
+error=(message)=>{
+    return{
+        status:'error',
+        message:message
+    }
+};
+module.exports={
+    success,
+    error
+}
